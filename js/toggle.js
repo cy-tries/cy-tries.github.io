@@ -4,8 +4,8 @@ const download = document.getElementById('download');
 
 function show(view) {
   const code = view === 'code';
-  document.getElementById('plain').hidden = code;
-  document.getElementById('code').hidden = !code;
+  document.getElementById('resume-plain').hidden = code;
+  document.getElementById('resume-code').hidden = !code;
   document.body.classList.toggle('code', code);
   buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.view === view)));
   download.href = code ? 'resume/Cy_Kong_Resume_Code.pdf' : 'resume/Cy_Kong_Resume.pdf';
